@@ -46,7 +46,6 @@ The plate-fin design lowered the maximum chip temperature by **8.4 °C** and met
 
 | File | Description |
 |---|---|
-| `Preliminary_Report_Baseline_v2.docx` | Full report (baseline, verification, validation and improvement) |
-| `Improvement_plate_fin.docx` | Improvement part of the report (Sections 6–7) |
-| `cool_plate.rar` | ANSYS project archive |
+| `Report.pdf` | Full report (baseline, verification, validation and improvement) |
+| `cool_plate.zip` | ANSYS Workbench project (`project.wbpj` + `project_files/`), stored with Git LFS |
 | `image/` | Figures used in this README |
